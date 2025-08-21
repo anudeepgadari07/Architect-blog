@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architect</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .nav-bar{
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 50px;
+            background-color: white;
+            z-index: 100;
+        }
+        .rr{
+            display: inline-block;
+            margin-left: 30px;
+            font-size: 19px;
+            text-decoration: none;
+            color: black;
+            padding-top: 18px;
+        }
+        .menu{
+            display: inline-block;
+            padding-left: 60%;
+        }
+        .menu a{
+            padding-left: 50px ;
+            font-size: 19px;
+            text-decoration: none;
+            color: black;
+        }
+        .home-img{
+            margin-top: 50px;
+            width: 100%;
+            position:relative;
+        }
+        .home-img>img{
+            width: 100%;
+        }
+        #br{
+            background-color: rgba(0, 0, 0, 0.637);
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+        .home-img .brand{
+            position: absolute;
+            top: 0;
+            font-size: 3em;
+            color: white;
+            padding-left: 45%;
+            padding-top: 20%;
+        }
+        .projects{
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .projects>.img{
+            display: inline-block;
+            width: 22%;
+            margin-left: 30px;
+            position: relative
+        }
+        .img img{
+            height: 250px;
+            width: 330px;
+        }
+        .projects h4{
+            position: absolute;
+            top: 0;
+            background-color: black;
+            color: white;
+        }
+        .projects1{
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .projects1>.img{
+            display: inline-block;
+            width: 22%;
+            margin-left: 30px;
+            position: relative;
+
+        }
+        .projects1 h4{
+            position: absolute;
+            top:0;
+            background-color: black;
+            color: white;
+        }
+        .about{
+            display: inline-block;
+            width: 100%;
+        }
+
+        .about-img{
+            display: inline-block;
+        }
+        .about-img>.imgs{
+            display: inline-block;
+            width:22%;
+            margin-left: 20px;
+
+        }
+        .imgs img{
+            height: 250px;
+            width: 330px;
+            
+        }
+        button{
+            margin-left: 10px;
+            height: 30px;
+            width: 300px;
+        }
+        .contact{
+            width: 100%;
+        }
+        .contact>.form{
+            width: 100%;
+            margin-left: 50px;
+            margin-right: 20px;
+        }
+        
+        .form input{
+            height: 40px;
+            width: 90%;
+            margin-bottom: 30px;
+        }
+        #but{
+            color: white;
+            background-color: black;
+            height: 40px;
+        }
+        #map{
+            width: auto;
+            margin-top: 20px;
+        }
+        .powered{
+            color: white;
+            background-color: black;
+            width: 100%;
+            height: 100px;
+            font-size: 1.5em;
+        }
+        .powered>p{
+            margin-left: 45%;
+            padding-top: 37px;
+
+            text-decoration: none;
+            
+        }
+        #li{
+            text-decoration: none;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="nav-bar">
+        <a href="#home" class="rr"><b>BR</b> Architect</a>
+        <div class="menu">
+            <a href="#project">Projects</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+    <div class="home-img" id="home">
+        <img src="https://www.w3schools.com/w3images/architect.jpg" alt="">
+        <h1 class="brand">
+            <span id="br">BR</span>
+            <span>Architect</span>
+        </h1>
+    </div>
+    <div class="projects">
+        <h1 id="project">Projects</h1>
+        <hr>
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house5.jpg" alt="">
+            <h4>Summer</h4>
+        </div>
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house2.jpg" alt="">
+            <h4>Brick House</h4>
+        </div>
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house3.jpg" alt="">
+            <h4>Renovated</h4>
+        </div>
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house4.jpg" alt="">
+            <h4>Barn House</h4>
+        </div>
+    </div>
+    <div class="projects1">
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house5.jpg" alt="">
+            <h4>Summer</h4>
+        </div>
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house2.jpg" alt="">
+            <h4>Brick House</h4>
+        </div>
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house3.jpg" alt="">
+            <h4>Renovated</h4>
+        </div>
+        <div class="img">
+            <img src="https://www.w3schools.com/w3images/house4.jpg" alt="">
+            <h4>Barn House</h4>
+        </div>
+    </div>
+
+    <div class="about">
+        <h1 id="about">About</h1>
+        <hr>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <div class="about-img">
+            <div class="imgs">
+                <img src="https://www.w3schools.com/w3images/team2.jpg" alt="">
+                <h3>John Doe</h3>
+                <h4>CEO&Founder</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit</p>
+                <button>Contact</button>
+
+            </div>
+            <div class="imgs">
+                <img src="https://www.w3schools.com/w3images/team1.jpg" alt="">
+                <h3>John Rose</h3>
+                <h4>Architect</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <button>Contact</button>
+            </div>
+            <div class="imgs">
+                <img src="https://www.w3schools.com/w3images/team3.jpg" alt="">
+                <h3>Mike</h3>
+                <h4>Engineer</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <button>Contact</button>
+            </div>
+            <div class="imgs">
+                <img src="https://www.w3schools.com/w3images/team4.jpg" alt="">
+                <h3>MK.silver</h3>
+                <h4>Labour</h4>
+                <p>Lorem ipsum dolor, sit amet constcvecho adineijbhf elit.</p>
+                <button>Contact</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact" >
+        <h1 id="contact">Contact</h1>
+        <hr>
+        <p>Lets get in touch and talk about your next project</p>
+        <div class="form">
+            <input type="text" placeholder="Name"><br>
+            <input type="text" placeholder="email"><br>
+            <input type="text" placeholder="Subject"><br>
+            <input type="text" placeholder="Comment"><br>
+            <button id="but">SEND MESSAGE</button>
+        </div>
+    </div>
+    <img id="map" src="https://www.w3schools.com/w3images/map.jpg" alt="">
+    <div class="powered">
+        <p>Powered by <a id="li" href="https://www.linkedin.com/in/anudeep-g-5a76b8256/">Anudeep G</a></p>
+    </div>
+</body>
+</html>
